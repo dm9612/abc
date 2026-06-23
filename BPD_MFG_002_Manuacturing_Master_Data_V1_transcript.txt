@@ -1,0 +1,33 @@
+[00:00] Priya (Process Lead): Okay, let's get started. This is the KT session for Manufacturing Master Data, MFG 002. Raj, you've read through the BPD doc already?
+
+[00:08] Raj (New Consultant): Yeah, I went through it. BOM, work centers, routing, production version, factory calendar, storage location. Seems pretty standard.
+
+[00:15] Priya: Right, the document itself covers the steps fine, but there's a bunch of stuff that always trips people up in their first week that never made it into the written doc. Let's go through it so you don't get stuck.
+
+[00:24] Raj: Sure, go ahead.
+
+[00:26] Priya: First thing — before anyone touches CS01 or CS02 to maintain a BOM, or CA01/CA02 for routing, they need the SAP_BR_PRODMASTER_SPECIALIST role assigned to their user. The BPD doesn't call this out as a prerequisite anywhere, it just assumes you already have it, but if you don't, the transactions won't even show up for you.
+
+[00:46] Raj: Got it. So that role has to be assigned before step one, basically.
+
+[00:50] Priya: Exactly. And here's the part people always forget — you can't just request that role same-day and expect to start working. You need to request access at least two business days in advance through the CT IT access portal. The approval has to go through the plant security team, and that doesn't happen instantly.
+
+[01:08] Raj: Two business days, got it. Is that the same for all three plants, Norcross, Lakewood, Woodbridge?
+
+[01:14] Priya: Same process everywhere, yeah, but the approver differs by plant. Just make sure whoever's onboarding submits that request early, otherwise they'll be sitting there on day one with nothing to do.
+
+[01:24] Raj: Makes sense. Anything else like that?
+
+[01:27] Priya: One more important one. If someone tries to log a BOM or routing change and gets the access wrong, be careful — the system will lock the user out after three failed attempts at the plant level. It's not a global lockout, it's plant-specific, but it still means a help desk ticket and a delay. So tell new users to double check their plant code before they start hammering CS01.
+
+[01:50] Raj: Three failed attempts and you're locked out at that plant. Okay, that's good to know, I would've just kept trying.
+
+[01:56] Priya: Yeah, exactly the kind of thing that's not written anywhere. Okay, walking through the actual steps now — BOM maintenance first using CS01 for create, CS02 for change, that part matches the doc. Then work center, routing, production version, and the factory calendar view in SCAL. Production storage location gets maintained last through MM02.
+
+[02:20] Raj: That all lines up with what I read. So really the only gaps are the role prerequisite, the two-day lead time on access requests, and the three-attempt lockout.
+
+[02:30] Priya: That's it. Everything else in the BPD is accurate, those three things are just tribal knowledge that never got written down. Good KT sessions are where that stuff finally gets captured.
+
+[02:40] Raj: Makes sense, I'll make sure that's in my notes. Thanks, Priya.
+
+[02:43] Priya: No problem. Let's move on to the next module.
